@@ -123,6 +123,8 @@ async function carregarTabela() {
 }
 
 busca.addEventListener('input', exibirTabela);
-filtroEvento.addEventListener('change', exibirTabela);
+if (filtroEvento) {
+    filtroEvento.addEventListener('change', exibirTabela);
+}
 atualizar.addEventListener('click', carregarTabela);
 carregarTabela();
